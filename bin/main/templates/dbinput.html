@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (~{::body},'db')}">
+<body>
+<div class="container">
+    <h1>Add a string to the database</h1>
+    <form action="/dbinput" method="post">
+        <input type="text" name="userString" maxlength="50" required/>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+</body>
+</html>
